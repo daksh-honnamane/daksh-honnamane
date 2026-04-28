@@ -3,8 +3,6 @@
 🧑‍🎓 Studying Computer Science through [AP CSP](https://apcentral.collegeboard.org/courses/ap-computer-science-principles) & [AP CSA](https://apstudents.collegeboard.org/courses/ap-computer-science-a) 💻 <br/>
 🟦 Member of [Mountain Ridge Future Business Leaders of America (FBLA) Chapter](https://www.instagram.com/ridgefbla/) 🟨
 
-![](https://github-readme-stats.vercel.app/api?username=daksh-honnamane&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
-
 # 💻 Tech Stack
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
