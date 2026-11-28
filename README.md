@@ -1,7 +1,7 @@
 # 👋 Hello, I'm Daksh!
 👩🏻‍💻 Student at Mountain Ridge High School 📚 <br/>
 🧑‍🎓 Studying Computer Science through [AP CSP](https://apcentral.collegeboard.org/courses/ap-computer-science-principles) & [AP CSA](https://apstudents.collegeboard.org/courses/ap-computer-science-a) 💻 <br/>
-🟦 National Finalist Member of [Mountain Ridge Future Business Leaders of America (FBLA) Chapter](https://www.instagram.com/ridgefbla/) 🟨
+🟦 National Finalist & Member of [Mountain Ridge Future Business Leaders of America (FBLA) Chapter](https://www.instagram.com/ridgefbla/) 🟨
 
 # 💻 Tech Stack
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
